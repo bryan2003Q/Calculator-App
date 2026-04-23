@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import Home from './home';
+import Calculator from './calculator';
 
 
 function App() {
@@ -49,14 +50,7 @@ function App() {
 
   if (showCalculator == true) {
     return (
-      <>
-        <div>
-          <h2>Calculator</h2>
-
-
-
-        </div>
-      </>
+      <Calculator onReturn={() => setShowCalculator(false)} />
     );
   }
 
